@@ -1,6 +1,6 @@
 # VulnTracker — Full‑Stack Security Findings Tracker
 
-A resume‑ready full‑stack app you can run locally or deploy. It demonstrates:
+A full‑stack app you can run locally or deploy. It demonstrates:
 - User registration & JWT login
 - Protected CRUD (Projects, Findings)
 - Role-ready structure (scoped for simplicity)
